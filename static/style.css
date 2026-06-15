@@ -1,0 +1,12 @@
+body { margin: 0; display: flex; height: 100vh; font-family: Arial, sans-serif; }
+#sidebar { width: 348px; overflow-y: auto; padding: 20px; background: #f5f5f5; box-shadow: 2px 0 5px rgba(0,0,0,0.1); }
+#map { flex: 1; }
+#searchInput, #categoryFilter { width: 100%; padding: 8px; margin: 8px 0; box-sizing: border-box; }
+#pointsList { max-height: 60vh; overflow-y: auto; }
+.list-item { padding: 10px; border-bottom: 1px solid #ddd; cursor: pointer; transition: background 0.2s; }
+.list-item:hover { background: #e0e0e0; }
+.list-item.active { background: #cce5ff; font-weight: bold; }
+#addForm { margin-top: 20px; }
+#addForm input, #addForm select, #addForm button { width: 100%; padding: 8px; margin: 4px 0; box-sizing: border-box; }
+#addForm button { background: #007bff; color: white; border: none; cursor: pointer; }
+#addForm button:hover { background: #0056b3; }
