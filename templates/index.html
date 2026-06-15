@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Heat Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+    <div id="sidebar">
+        <h2>Study Spots</h2>
+        <input type="text" id="searchInput" placeholder="Search by name...">
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="library">Library</option>
+            <option value="lounge">Lounge</option>
+            <option value="study">Study Room</option>
+            <option value="cafe">Cafe</option>
+            <option value="building">Building</option>
+            <option value="other">Other</option>
+        </select>
+        <div id="pointsList"></div>
+        <h3>Add a Spot</h3>
+        <form id="addForm">
+            <input type="text" id="newName" placeholder="Name" required>
+            <input type="number" id="newLat" placeholder="Latitude" step="any" required>
+            <input type="number" id="newLng" placeholder="Longitude" step="any" required>
+            <select id="newCategory">
+                <option value="other">Other</option>
+                <option value="library">Library</option>
+                <option value="lounge">Lounge</option>
+                <option value="study">Study Room</option>
+                <option value="cafe">Cafe</option>
+                <option value="building">Building</option>
+            </select>
+            <input type="number" id="newOccupancy" placeholder="Occupancy (0-100)" min="0" max="100" required>
+            <button type="submit">Add</button>
+        </form>
+    </div>
+    <div id="map"></div>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
